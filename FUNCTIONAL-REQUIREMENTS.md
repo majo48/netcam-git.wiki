@@ -3,7 +3,7 @@ Here we will organize the functional requirements for this project by system fea
 # General 
 * NVRCCTV: The system can be described as a NVR (network video recorder) or a CCTV (closed circuit television).
 * NOTALARM: The system is definitely not an alarm system, any exceptions see [Notifications].
-* AUTOMATED: The system shall run automatically, without any actions needed by users or admins.
+* AUTOMATED: The system shall run automatically (24/7), without any actions needed by users or admins.
 
 # Scope
 * ONEHOME: The system is restricted to one location only, our home.
@@ -11,10 +11,27 @@ Here we will organize the functional requirements for this project by system fea
 * SWISSLAW: The privacy of third parties is protected by Swiss law, see https://www.edoeb.admin.ch/edoeb/de/home/datenschutz/dokumentation/merkblaetter/videoueberwachung-durch-private-personen.html 
 
 # Notifications
+* EVENTS: All events shall be logged locally (server) and remotely (cloud).
+* MONITOR: The remote cloud shall monitor the local server and cameras.
+* WARNINGS: The 'admin' role shall receive PUSH messages for all events which indicate:
+  * TAMPERING: The security camera(s) is(are) being tampered with.
+  * SERVICEDOWN: Any services being monitored are down (or up again).
+  * EXCEPTIONS: The software has encountered an exceptions.
+  * OTHERS: Any other critical events, which indicate that a subsystem is down.
+   
+# Cameras
+* SUPPLIERS: Most suppliers of high quality security cameras are based in China.
+  * ACTI: Makes some nice cameras, however with a low resolution for low priced cameras (based in Taiwan).
+  * TRENDNET: Makes some nice cameras, however their software is years behind other suppliers (based in USA). 
+  * ABUS: Makes some nice cameras, however these are not NDAA compliant (based in Germany).
+  * ANNKE: Makes a perfect 8MP camera for about 30% of the price of all competitors. This is a subsidery of HikVision (based in China). 
+* BESTPRICE: Use what you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software.
 
+# Local Server
+* 
 
-# Local Storage
+# Remote Server
 
-# Remote Storage
+# Communication
 
 # User Management
