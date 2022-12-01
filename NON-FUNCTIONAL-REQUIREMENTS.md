@@ -3,8 +3,11 @@
 * The subsystems involved shall save video events automatically, after a delay of no longer than 15 seconds.
 
 # Security Requirements
-* Cameras from Chinese production are potential security risks, isolate these from the local network.
-* Use guidance from the NDAA (National Defense Authorization Act).
+* NDAA: Cameras from Chinese production are potential security risks, isolate these from the local network. Use guidance from the National Defense Authorization Act accordingly.
+* STORAGE: All stored information (video or events) shall be stored both locally and remotely (cloud).
+  * TIMESTAMPS: All stored video information or events shall contain timestamps.
+  * FIFO: All stored information shall be deleted automatically, depending on the storage capacity.
+  * NO-WIFI: All transmissions from the source (cameras), locally and to the cloud are bound to wires.
 
 # Software Quality
 Priority of all quality attributes:
@@ -26,9 +29,6 @@ Priority of all quality attributes:
   * The 'admin' role is used for administration purposes, by humans only.
   * The 'user' role is used for accessing stored video information in the local network, by humans only.
   * The 'operator' role is used for accessing the live camera feeds, for automation purposes only.
-* All stored information (video or events) shall be stored both locally and remotely (cloud).
-  * All stored video information or events shall contain timestamps.
-  * All stored information(FIFO) shall be deleted automatically, depending on the storage capacity.
 
 # Other Requirements
 * The language in this application is English.
