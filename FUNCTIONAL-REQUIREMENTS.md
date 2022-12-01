@@ -25,12 +25,16 @@ Here we will organize the functional requirements for this project by system fea
   * TRENDNET: Makes some nice cameras, however their software is years behind other suppliers (based in USA). 
   * ABUS: Makes some nice cameras, however these seem not to be NDAA compliant (based in Germany).
   * ANNKE: Makes a perfect 8MP camera for about 30% of the price of all competitors. This is a subsidery of HikVision (based in China). 
-* BESTPRICE: Buy what you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, heed NDAA.
+* BESTPRICE: Buy what you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, however heed NDAA.
 
 # Local Server
-* 
+* HW: Use a small sized home server with two LAN connectors
+  * LAN: Home network and a separate camera network
+* OS: Use Ubuntu 20.04, which has LTS of 5 years.
+* @@continue here
 
-# Remote Server
+# Cloud
+* CONTABO: Virtual Private Server VPS S: 4 cores, 8 GB RAM, 200 GB SSD, Ubuntu 20.04 @ Euro 5.99 / month (71.88 / year)
 
 # Communication
 
