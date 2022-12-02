@@ -26,7 +26,7 @@ Here I have organized the functional requirements for this project by system fea
   * TRENDNET: Makes some nice cameras, however their software is years behind other suppliers (based in USA). 
   * ABUS: Makes some nice cameras, however these seem not to be NDAA compliant (based in Germany).
   * ANNKE: By InkoVision, makes a perfect 8MP camera for about 30% of the price of all competitors. This is a subsidery of HikVision (based in China). 
-* BESTPRICE: Buy what you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, however heed NDAA.
+* BESTPRICE: Buy the best you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, however heed NDAA.
 
 # Local Server
 * HW: Use a small sized, quad core home server with two or more LAN connectors.
