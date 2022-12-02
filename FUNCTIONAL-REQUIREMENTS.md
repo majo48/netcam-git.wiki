@@ -1,4 +1,4 @@
-Here I have organized the functional requirements for this project by system features, e.g. the major services provided by the product. 
+Here I have organized the functional requirements for this project by system features, e.g. the major services provided by the product. This is a informal and verbose description of features. Each feature has a unique keyword (CAPITALIZED) which can be referenced in the application's code.  
 
 # General 
 * NVRCCTV: The system can be described as a NVR (network video recorder) or a CCTV (closed circuit television).
