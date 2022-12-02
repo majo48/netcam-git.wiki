@@ -41,13 +41,13 @@ Here I have organized the functional requirements for this project by system fea
 
 # Communication protocols
 * RTSP: Real Time Streaming Protocoll between local server and cameras
-* HTTP: Hypertext transmission protocoll between local server and users in the local network.
+* HTTPS: Hypertext transmission protocoll between local server and users in the local network.
 * AWSS3: Amazon Web Services S3 storage protocol between local server and the cloud 
 
-# User Management
-* LOCALADMIN:
-* LOCALUSER:
-* OPERATOR:
-
-
 # Local webserver
+* USER: Any user with access to local network can read all webpages
+* CURRENT: choose and view the current feed from any attached camera
+* DAILYCLIPS: choose and view all videoclips stored today (1 day)
+* WEEKLYCLIPS: choose and view all videos stored last week (7 days)
+* MONTHLYCLIPS: choose and view all videos stored last month (31 days)
+* BROWSERS: must be compatible with Firefox, Chrome and Safari browsers on Mac, Windows, iPhone or iPad
