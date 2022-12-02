@@ -29,25 +29,31 @@ Here I have organized the functional requirements for this project by system fea
 * BESTPRICE: Buy what you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, however heed NDAA.
 
 # Local Server
-* HW: Use a small sized home server with two or more LAN connectors
-  * LAN1: Home network
-  * LAN2: Camera network
+* HW: Use a small sized home server with two or more LAN connectors.
+  * LAN1: Home network.
+  * LAN2: Camera network.
 * OS: Use Ubuntu 20.04, which has LTS of 5 years.
+* APPS: Build apps with Python, Opencv, Flask, etc.  
 
 # Cloud
 * OBJECTSTORAGE: S3 Object Storage
-  * CONTABO: S3-Compatible Object Storage, €2.49 / 250 GB/month 
-  * AWS: S3 Object Storage, €3.00 up to €6.00 / 250 GB/month
+  * CONTABO: S3-Compatible Object Storage, €2.49 / 250 GB/month. 
+  * AWS: S3 Object Storage, €3.00 up to €6.00 / 250 GB/month.
 
 # Communication protocols
-* RTSP: Real Time Streaming Protocoll between local server and cameras
+* RTSP: Real Time Streaming Protocoll between local server and cameras.
 * HTTPS: Hypertext transmission protocoll between local server and users in the local network.
-* AWSS3: Amazon Web Services S3 storage protocol between local server and the cloud 
+* AWSS3: Amazon Web Services S3 storage protocol between local server and the cloud.
 
 # Local webserver
-* USER: Any user with access to local network can read all webpages
-* CURRENT: choose and view the current feed from any attached camera
-* DAILYCLIPS: choose and view all videoclips stored today (1 day)
-* WEEKLYCLIPS: choose and view all videos stored last week (7 days)
-* MONTHLYCLIPS: choose and view all videos stored last month (31 days)
-* BROWSERS: must be compatible with Firefox, Chrome and Safari browsers on Mac, Windows, iPhone or iPad
+* USER: Any user with access to local network can read all webpages.
+* CURRENT: Choose and view the current feed from any attached camera.
+* TILEDVIEW: View all attached cameras in a tiled view.
+* DAILYCLIPS: Choose and view all videoclips stored today (1 day).
+* WEEKLYCLIPS: Choose and view all videos stored last week (7 days).
+* MONTHLYCLIPS: Choose and view all videos stored last month (31 days).
+* BROWSERS: Must be compatible with Firefox, Chrome and Safari browsers on Mac, Windows, iPhone or iPad.
+
+# iPhone
+* PUSHMSGS: Push messages from the local server.
+* AMAZONSNS: Push messages from the AWS S3 provider.
