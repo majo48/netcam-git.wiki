@@ -4,7 +4,7 @@
 
 # Security Requirements
 * NDAA: Cameras from Chinese production are potential security risks, isolate these from the local network. Use guidance from the National Defense Authorization Act accordingly.
-* STORAGE: All stored information (video or events) shall be stored both locally and remotely (cloud).
+* STORAGE: All stored information (videoclips, events, status info) shall be stored both locally and remotely (cloud).
   * TIMESTAMPS: All stored video information or events shall contain timestamps.
   * FIFO: All stored information shall be deleted automatically, depending on the subsystem storage capacity.
   * NOWIFI: All transmissions from the source (cameras), locally and to the cloud are bound to wires.
@@ -32,6 +32,6 @@ PRIORITIES: Priority of all quality attributes:
   * OPERATOR: The 'operator' role is used for accessing the live camera feeds, for automation purposes only.
 
 # Other Requirements
-* LANGUAGE: The language in this application is English, other languages (D/I/F) or multilingual is not anticipated.
+* LANGUAGE: The language in this application is English, other languages (D/I/F) or multilingual is not needed.
 
 
