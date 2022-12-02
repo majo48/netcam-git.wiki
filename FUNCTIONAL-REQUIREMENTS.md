@@ -25,8 +25,8 @@ Here I have organized the functional requirements for this project by system fea
   * ACTI: Makes some nice cameras, however with a low resolution for low priced cameras (based in Taiwan).
   * TRENDNET: Makes some nice cameras, however their software is years behind other suppliers (based in USA). 
   * ABUS: Makes some nice cameras, however these seem not to be NDAA compliant (based in Germany).
-  * ANNKE: By InkoVision, makes a perfect 8MP camera for about 30% of the price of all competitors. This is a subsidery of HikVision (based in China). 
-* BESTPRICE: Buy the best you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, however heed NDAA.
+  * ANNKE: By InkoVision, makes a perfect 8MP camera for about 30% of the price of all competitors. This is a subsidiary of HikVision (based in China). 
+* BESTPRICE: Buy the best you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, heed NDAA.
 
 # Local Server
 * HW: Use a small sized, quad core home server with two or more LAN connectors.
@@ -34,6 +34,7 @@ Here I have organized the functional requirements for this project by system fea
   * LAN2: Camera network.
 * OS: Use Ubuntu 20.04, which has LTS of 5 years.
 * APP: Build app with Python, Opencv, Flask, Threads etc.
+  * VMWARE: Build application on virtual server (Fusion Player 12, free on Mac). 
   * VIDOBJS: Save video objects if motion is detected:
     * LEADIN: record 1 second of video, before the first motion is detected.
     * LEADOUT: record 5 seconds of video, after last motion is detected.
