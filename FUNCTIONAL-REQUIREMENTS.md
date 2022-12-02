@@ -9,16 +9,16 @@ Here I have organized the functional requirements for this project by system fea
 * ONEHOME: The system is restricted to one location only, our home.
 * OUTSIDE: The video information is restricted to the outside of our house.
 * SWISSLAW: The privacy of third parties is protected by Swiss law, see https://www.edoeb.admin.ch/edoeb/de/home/datenschutz/dokumentation/merkblaetter/videoueberwachung-durch-private-personen.html 
-* SIGNS: In order for videos to be recognized as valid proof by the law, the making/taking of videos must be advertised to third parties (e.g. burglars) with signs.
+* SIGNS: In order for videos to be recognized as valid proof by the law, the making/taking of videos must be advertised to third parties (e.g. burglars) with signs. Absurd, but that's the law here in Switzerland.
 
 # Notifications
-* EVENTS: All events shall be logged locally (server) and remotely (cloud).
-* MONITOR: The remote cloud shall monitor the local server and cameras.
+* EVENTS: All events (videoclips) shall be logged locally (server) and remotely (cloud).
+* MONITOR: The local server, cameras, alarm systems and network (WIFI) shall be monitored locally and in the cloud.
 * WARNINGS: The 'admin' role shall receive PUSH messages for all events which indicate:
   * TAMPERING: The security camera(s) is(are) being tampered with.
   * SERVICEDOWN: Any services being monitored are down (or up again).
   * EXCEPTIONS: The software has encountered an exceptions.
-  * OTHERS: Any other critical events, which indicate that a subsystem is down.
+  * OTHERS: Any other critical events or monitoring information, which indicate that a subsystem is down.
    
 # Cameras
 * SUPPLIERS: Most suppliers of high quality security cameras are based in China.
@@ -29,14 +29,25 @@ Here I have organized the functional requirements for this project by system fea
 * BESTPRICE: Buy what you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, however heed NDAA.
 
 # Local Server
-* HW: Use a small sized home server with two LAN connectors
-  * LAN: Home network and a separate camera network
+* HW: Use a small sized home server with two or more LAN connectors
+  * LAN1: Home network
+  * LAN2: Camera network
 * OS: Use Ubuntu 20.04, which has LTS of 5 years.
-* @@continue here
 
 # Cloud
-* CONTABO: Virtual Private Server VPS S: 4 cores, 8 GB RAM, 200 GB SSD, Ubuntu 20.04 @ Euro 5.99 / month (71.88 / year)
+* OBJECTSTORAGE: S3 Object Storage
+  * CONTABO: S3-Compatible Object Storage, €2.49 / 250 GB/month 
+  * AWS: S3 Object Storage, €3.00 up to €6.00 / 250 GB/month
 
-# Communication
+# Communication protocols
+* RTSP: Real Time Streaming Protocoll between local server and cameras
+* HTTP: Hypertext transmission protocoll between local server and users in the local network.
+* AWSS3: Amazon Web Services S3 storage protocol between local server and the cloud 
 
 # User Management
+* LOCALADMIN:
+* LOCALUSER:
+* OPERATOR:
+
+
+# Local webserver
