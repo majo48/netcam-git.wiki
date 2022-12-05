@@ -27,11 +27,10 @@ Here I have organized the functional requirements for this project by system fea
   * ABUS: Makes some nice cameras, however these seem not to be NDAA compliant (based in Germany).
   * ANNKE: By InkoVision, makes a perfect 8MP camera for about 30% of the price of all competitors. This is a subsidiary of HikVision (based in China). 
 * BESTPRICE: Buy the best you can afford, currently this is ANNKE (see above): ONVIF compliant, uses HikVision Software, heed NDAA.
+* SANDBOX: The network cameras are in a separate network (172.16.x.x), behind a router, connected to the local server only (rules). 
 
 # Local Server
-* HW: Use a small sized, quad core home server with two or more LAN connectors.
-  * LAN1: Home network.
-  * LAN2: Camera network.
+* HW: Use a small sized, quad core home server with one LAN connector (192.168.x.x).
 * OS: Use Ubuntu 20.04, which has LTS of 5 years.
 * APP: Build app with Python, Opencv, Flask, Threads etc.
   * VMWARE: Build application on virtual server (Fusion Player 12, free on Mac). 
