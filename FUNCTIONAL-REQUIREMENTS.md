@@ -9,7 +9,7 @@ Here I have organized the functional requirements for this project by system fea
 * ONEHOME: The system is restricted to one location only, our home.
 * OUTSIDE: The video information is restricted to the outside of our house.
 * SWISSLAW: The privacy of third parties is protected by Swiss law, see https://www.edoeb.admin.ch/edoeb/de/home/datenschutz/dokumentation/merkblaetter/videoueberwachung-durch-private-personen.html 
-* SIGNS: In order for videos to be recognized as valid proof by the law, the making/taking of videos must be advertised to third parties (crooks) with signs. Absurd, but that's how it is with privacy laws in Switzerland/we have too many lawyers in parliament.
+* SIGNS: In order for videos to be recognized as valid proof by the law, the making/taking of videos must be advertised to third parties (crooks) with signs. Absurd, but that's how it is with privacy laws in Switzerland: too many lawyers in parliament protecting future clients instead of voters.
 
 # Notifications
 * EVENTS: All events (videoclips) shall be logged locally (server) and remotely (cloud).
