@@ -2,8 +2,8 @@ This one man project can be deconstructed into the following phases:
 * Orientation: 
   * which cameras are feasible 
   * and affordable 
-* Exploration: 
-  * what can we do with the chosen cameras <<<<< CURRENT PHASE
+* Exploration: <<<<< CURRENT PHASE >>>>>
+  * what can we do with the chosen cameras 
 * Build Core: 
   * plan, 
   * build, 
